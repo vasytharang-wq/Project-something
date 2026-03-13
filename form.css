@@ -1,0 +1,170 @@
+fieldset{
+
+    background-color: lightcyan;
+    border-color: aqua;
+    border-width: 20;
+
+}
+
+
+.form__label-name{
+
+    margin-left: 30px;
+ margin-top: 20px; /* Moves text down by 20px */
+
+ font-size: xx-large;
+ font-family: verdana;
+
+}
+
+.form__label-email{
+
+   
+    margin-left: px;
+
+ font-size: xx-large;
+ font-family: verdana;
+
+}
+
+.form__label-number{
+
+   
+    margin-left: px;
+
+ font-size: xx-large;
+ font-family: verdana;
+
+}
+
+.form__label-password{
+
+   
+    margin-left: px;
+
+ font-size: xx-large;
+ font-family: verdana;
+
+}
+
+
+
+
+
+
+.form__input1{
+ 
+  margin-left: 0; 
+  margin-top: 60px;
+}
+
+.form__input2{
+    margin-left: ; /*580*/
+    margin-top: ; /*-150*/
+}
+
+
+legend{
+    
+    font-family: cursive;
+    font-weight: 500;
+    font-size:40;
+    text-align: center;
+    text-decoration: underline dashed;
+     text-decoration-color: aqua;
+    
+
+}
+
+input {
+    font-family: cursive;
+    font-weight: 200;
+    font-size: 1.1em;
+    padding: 19px 70px;
+    margin: 30px 0;
+   
+   border-radius:  10px;
+
+
+
+}
+
+.form__btn {
+
+    font-family: sans-serif;
+    font-weight: 600;
+    font-size: 1.1em;
+    padding: 10px 16px;
+    margin: 10px 0;
+
+    color: #ffffff;
+    background: #14b64a;
+    border: #0fa942;
+    border-radius: 5px;
+
+    cursor: pointer;
+    outline: none;
+}
+
+.form__btn:active{
+    background: #297c44;
+
+
+}
+
+.form__personal {
+   
+    font-size: 30;
+    border-radius: 10px;
+    font-family: cursive;
+}
+
+.form__personalinterest{
+
+    font-size:  35;
+    font-family: verdana;
+}
+
+.form__DOB{
+
+    font-size:  35;
+    font-family: verdana;
+}
+
+.form__AreaOfInterest{
+
+    font-size:  35;
+    font-family: verdana;
+}
+
+.form__Gender{
+
+    font-size:  35;
+    font-family: verdana;
+}
+
+input[type="checkbox"] {
+
+    outline: 2px solid red;
+     width: 30;
+     height: 30;
+    box-shadow: 0 0 5px red;
+
+}
+
+input[type="checkbox"]:checked {
+    outline-color: green;
+    box-shadow: 0 0 5px green;
+}
+
+input[type="radio"]:checked {
+    
+    outline-color: rgb(128, 0, 0);
+    box-shadow: 0 0 5px rgb(128, 0, 11);
+  
+}
+
+
+
+
+
